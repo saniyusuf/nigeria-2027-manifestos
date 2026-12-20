@@ -1,0 +1,21 @@
+{
+ "name": "Nigeria 2027: three manifestos, one fact-check",
+ "short_name": "Nigeria 2027",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  },
+  {
+   "src": "og.png",
+   "sizes": "1200x630",
+   "type": "image/png"
+  }
+ ]
+}
